@@ -1,0 +1,13 @@
+{
+  "watch": ["backend"],
+  "ignore": [
+    "uploads/*",
+    "*.pdf",
+    "*.docx",
+    "*.xlsx",
+    "*.csv",
+    "*.png",
+    "*.jpg",
+    "*.jpeg"
+  ]
+}

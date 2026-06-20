@@ -1,0 +1,151 @@
+.hidden-file-input{
+    display:none;
+}
+
+.chat-box{
+    display:flex;
+    align-items:flex-end;
+    gap:10px;
+    flex-shrink:0;
+
+    padding:10px;
+
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:var(--radius-lg);
+
+    transition:border-color .2s var(--ease), box-shadow .2s var(--ease);
+}
+
+.chat-box:focus-within{
+    border-color:rgba(255,107,53,.45);
+    box-shadow:0 0 0 3px var(--primary-dim);
+}
+
+.icon-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-shrink:0;
+
+    width:42px;
+    height:42px;
+
+    background:none;
+    border:none;
+    border-radius:50%;
+
+    transition:background .2s var(--ease), transform .15s var(--ease);
+}
+
+.icon-btn:hover{
+    background:var(--primary-dim);
+}
+
+.icon-btn:active{
+    transform:scale(.9);
+}
+
+.icon-btn svg{
+    width:21px;
+    height:21px;
+    color:var(--primary);
+    transition:transform .15s var(--ease);
+}
+
+.input-box{
+    flex:1;
+
+    background:none;
+    color:var(--text);
+    font-size:.95rem;
+    font-family:inherit;
+
+    border:none;
+    outline:none;
+
+    resize:none;
+
+    min-height:24px;
+    max-height:150px;
+    padding:9px 4px;
+
+    overflow-y:auto;
+}
+
+.input-box::placeholder{
+    color:var(--muted-2);
+}
+
+.input-box:disabled{
+    opacity:.6;
+}
+
+.submit-btn{
+    width:42px;
+    height:42px;
+
+    border:none;
+    border-radius:12px;
+
+    background:var(--primary);
+
+    transition:background .2s var(--ease), transform .15s var(--ease), opacity .2s var(--ease);
+}
+
+.submit-btn:hover:not(:disabled){
+    background:#ff7d4d;
+}
+
+.submit-btn:active:not(:disabled){
+    transform:scale(.92);
+}
+
+.submit-btn svg{
+    color:#1a0f08;
+}
+
+.submit-btn:disabled{
+    opacity:.45;
+    cursor:not-allowed;
+    background:var(--surface-3);
+}
+
+.submit-btn:disabled svg{
+    color:var(--muted);
+}
+
+.spinner{
+    width:18px;
+    height:18px;
+    margin:0 auto;
+
+    border:2.5px solid rgba(26,15,8,.25);
+    border-top-color:#1a0f08;
+    border-radius:50%;
+
+    animation:spin .7s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+@media (max-width: 768px){
+    .chat-box{
+        padding:8px;
+        border-radius:var(--radius-md);
+    }
+
+    .icon-btn,
+    .submit-btn{
+        width:38px;
+        height:38px;
+    }
+
+    .input-box{
+        font-size:.9rem;
+    }
+}
