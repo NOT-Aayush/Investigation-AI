@@ -37,11 +37,10 @@ The platform combines LLMs, OCR, metadata analysis, and modular enrichment pipel
 ### Backend
 - Node.js
 - Express
-- TypeScript
+- JavaScript
 
 ### Database
 - PostgreSQL
-- Prisma ORM
 
 ### AI & Analysis
 - Ollama (LLMs)
