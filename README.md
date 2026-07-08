@@ -3,9 +3,9 @@
 An AI-assisted Open Source Intelligence (OSINT) platform that automates digital investigations by extracting entities from documents, enriching intelligence using multiple analysis modules, and generating comprehensive investigation reports.
 
 The platform combines LLMs, OCR, metadata analysis, and modular enrichment pipelines to significantly reduce manual investigation time.
-**Note** Only Frontend is uploaded here
----
 
+---
+Note: Only Frontend is uploaded here
 ## ✨ Features
 
 - 📁 Multi-file evidence upload
